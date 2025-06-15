@@ -2,9 +2,19 @@
 This is a capstone group project for the Data Mining course CSCE 874 at UNL. There were 4 team members. My contribution in this project lies in data shaping using techniques like binarization, and discretization. Then I used association rule mining to predict maize yield by connecting maize's phenotypic characters such as cob length, mass, ear length, etc., and the available gene expressions.
 ### Notes:
 ```
-This documentation addresses the contributions by me to the final project as part of my final grade. 
+While this is a group project, I belive I have contributed a substantial amount of work from my side. Therefore, this documentation covers relevant content that constitute as my contributions to this project, which counts toward my final grade.
+All code in Python was written using Jupyter Notebook for ease of development, docmenting knowledge, and testing. 
 
-All code in Python was written using Jupyter Notebook for ease of development and testing.
+Breakdown of contribution: 
+
+- Parts of the documentation that address the broad scope of the project is taken from final presentation that is part of team work. 
+
+My whole contribution were on : 
+
+- Tasks related to data shaping and cleaning of Genotypic and Phenotypic data sets(as part of association rule mining related Python library). 
+
+- All things related to Itemset Generation and Association Rule Mining between Genotypic and Phenotypic data. 
+
 ```
 
 ## Repo File Structure
@@ -31,3 +41,5 @@ Further, if need be to dive right into the results, they can be found inside thi
 ### If you'd like to
 - read the **initial poposal** 👉🏼 [Project Proposal](maizeTeam_project_proposal.pdf)
 - skim through the **final presentation** 👉🏼 [Final Presentation](final_presentation.pptx)
+
+## Project Documentation 
