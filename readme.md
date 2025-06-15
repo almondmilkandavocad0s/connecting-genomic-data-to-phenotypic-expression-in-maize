@@ -123,7 +123,7 @@ Genome Header <br>
 S1: chromosome 1 (a DNA sequence) <br>
 804553: the 804553rd location of the chromosome
 
-![alt text](image-1.png)
+![alt text](assets/image-1.png) 
 
 
 #### PHENOME DATA 
@@ -131,45 +131,45 @@ S1: chromosome 1 (a DNA sequence) <br>
 * Dimension: 247 rows x 46 columns
 * Discretized Phenome dataset => bin sizes of 3 to mine relationships among the  yield related phenotypic traits
 
-![alt text](image-2.png)
+![alt text](assets/image-2.png)
 
 ### Correlation Matrix 
 Phenotypic Correlations is shown here <br> 
-![alt text](image-3.png)
+![alt text](assets/image-3.png)
 
 ### Association Analysis
 
 #### GENOME DATA
 Performed Association Analysis on the Genome Dataset to examine association among several SNP markers. Genome dataset binarization to feed into the `‘apriori’` function from `’mlxtend’` python library. <br> 
 
-![alt text](image-4.png)
+![alt text](assets/image-4.png)
 
 **OUTPUT:** Frequent item sets generation <br>
 
 * with _min_support = 0.40_
-![alt text](image-5.png)
+![alt text](assets/image-5.png)
 
 * with _min_support = 0.46_
-![alt text](image-6.png)
+![alt text](assets/image-6.png)
 
 **OUTPUT:** Association Rule Generation <br>
 _min_confidence = 0.9_ <br>
 _416 Rules_ generated on itemset with min_support = 0.46 <br>
-![alt text](image-7.png)
+![alt text](assets/image-7.png)
 
 **Some sample association rule mining of SNP markers in genome data**
 
 _1 itemset_
-![alt text](image-8.png)
+![alt text](assets/image-8.png)
 
 _2 itemsets_
-![alt text](image-9.png)
+![alt text](assets/image-9.png)
 
 _3 itemsets_
-![alt text](image-10.png)
+![alt text](assets/image-10.png)
 
 _4 itemsets_
-![alt text](image-11.png)
+![alt text](assets/image-11.png)
 
 #### PHENOME DATA
 * Performed binarization on the discretized phenome dataset
@@ -179,30 +179,30 @@ _4 itemsets_
 * After binarization the dimensions of the dataset is 247 rows x 315 columns 
 <br>
 
-![alt text](image-12.png)
+![alt text](assets/image-12.png)
 
 **OUTPUT:** Frequent item sets generation <br>
 * with _min_support = 0.30
-![alt text](image-13.png)
+![alt text](assets/image-13.png)
 
 * with _min_support = 0.38_
-![alt text](image-14.png)
+![alt text](assets/image-14.png)
 
 **OUTPUT:** Association Rule Generation <br>
 _min_confidence = 0.9_ <br>
 _1040 Rules_ generated on itemset with min_support = 0.30 <br>
-![alt text](image-15.png)
+![alt text](assets/image-15.png)
 
 **Some sample association mining of features pertaining to medium yield of maize plants**
 
 _1 itemset_
-![alt text](image-16.png)
+![alt text](assets/image-16.png)
 
 _2 itemsets_
-![alt text](image-17.png)
+![alt text](assets/image-17.png)
 
 _3 itemsets_
-![alt text](image-18.png)
+![alt text](assets/image-18.png)
 
 
 ### Meaningful Gene Expression in Maize
