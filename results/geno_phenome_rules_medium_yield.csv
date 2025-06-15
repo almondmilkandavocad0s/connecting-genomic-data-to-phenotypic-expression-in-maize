@@ -1,0 +1,4 @@
+antecedents,consequents,antecedent_len,consequent_len,support,confidence,lift
+"{'CobLength_(114.927, 146.583]'}",({'yield_label_Medium'},1,1,0.45,0.65,1.08
+"({'EarMass_(60.353, 83.417]'}",{'yield_label_Medium'},1,1,0.43,0.78,1.31
+"{'Weight20Kernels_(3.587, 4.993]'}",{'yield_label_Medium'},1,1,0.44,0.64,1.07

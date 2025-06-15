@@ -1,0 +1,71 @@
+antecedents,consequents,support,confidence,lift
+"{'DaysToSilk0607_summer_blup_(77.417, 96.163]'}",{'yield_label_Medium'),0.36,0.64,1.08
+"{'DaysToAnthesis0607_summer_blup_(75.62, 92.83]'}",{'yield_label_Medium'),0.36,0.64,1.08
+"{'PlantHeight0607_blup_(125.293, 158.067]'}",{'yield_label_Medium'),0.37,0.66,1.12
+"{'EarHeight0607_blup_(59.817, 85.433]'}",{'yield_label_Medium'),0.36,0.66,1.12
+"{'LeafLength0607_blup_(649.097, 805.663]'}",{'yield_label_Medium'),0.36,0.63,1.06
+"{'LeafWidth0607_blup_(69.993, 94.277]'}",{'yield_label_Medium'),0.44,0.64,1.07
+"{'TassLength0607_blup_(275.05, 355.59]'}",{'yield_label_Medium'),0.38,0.61,1.02
+"{'CobDiam0607summer_blup_(22.78, 27.38]'}",{'yield_label_Medium'),0.42,0.61,1.02
+"{'CobLength0607summer_blup_(114.927, 146.583]'}",{'yield_label_Medium'),0.45,0.65,1.09
+"{'EarRowNo0607summer_blup_(13.163, 15.887]'}",{'yield_label_Medium'),0.32,0.6,1.01
+"{'KernelNoPerRow0607summer_blup_(20.447, 25.563]'}",{'yield_label_Medium'),0.4,0.67,1.12
+"{'EarMass0607summer_blup_(60.353, 83.417]'}",{'yield_label_Medium'),0.42,0.77,1.29
+"{'Weight20Kernels0607summer_blup_(3.587, 4.993]'}",{'yield_label_Medium'),0.44,0.64,1.07
+"{'TotalKernelNo0607summer_blup_(209.24, 271.98]'}",{'yield_label_Medium'),0.4,0.73,1.23
+"{'NodeNumberBelowEar0607summer_blup_(6.957, 9.633]'}",{'yield_label_Medium'),0.37,0.61,1.03
+"{'NodeNumberAboveEar0607summer_blup_(5.297, 6.973]'}",{'yield_label_Medium'),0.4,0.63,1.06
+"{'DaysToAnthesis0607_summer_blup_(75.62, 92.83]', 'DaysToSilk0607_summer_blup_(77.417, 96.163]'}",{'yield_label_Medium'),0.34,0.64,1.08
+"{'TotalKernelWeight0607summer_blup_(39.843, 58.907]', 'DaysToSilk0607_summer_blup_(77.417, 96.163]'}",{'yield_label_Medium'),0.36,1,1.68
+"{'TotalKernelWeight0607summer_blup_(39.843, 58.907]', 'DaysToAnthesis0607_summer_blup_(75.62, 92.83]'}",{'yield_label_Medium'),0.36,1,1.68
+"{'ASI0607_summer_blup_(1.617, 4.063]', 'TotalKernelWeight0607summer_blup_(39.843, 58.907]'}",{'yield_label_Medium'),0.31,1,1.68
+"{'TotalKernelWeight0607summer_blup_(39.843, 58.907]', 'PlantHeight0607_blup_(125.293, 158.067]'}",{'yield_label_Medium'),0.37,1,1.68
+"{'EarHeight0607_blup_(59.817, 85.433]', 'TotalKernelWeight0607summer_blup_(39.843, 58.907]'}",{'yield_label_Medium'),0.36,1,1.68
+"{'LeafLength0607_blup_(649.097, 805.663]', 'TotalKernelWeight0607summer_blup_(39.843, 58.907]'}",{'yield_label_Medium'),0.36,1,1.68
+"{'LeafWidth0607_blup_(69.993, 94.277]', 'CobDiam0607summer_blup_(22.78, 27.38]'}",{'yield_label_Medium'),0.32,0.65,1.1
+"{'CobLength0607summer_blup_(114.927, 146.583]', 'LeafWidth0607_blup_(69.993, 94.277]'}",{'yield_label_Medium'),0.33,0.68,1.13
+"{'EarMass0607summer_blup_(60.353, 83.417]', 'LeafWidth0607_blup_(69.993, 94.277]'}",{'yield_label_Medium'),0.31,0.77,1.29
+"{'LeafWidth0607_blup_(69.993, 94.277]', 'TotalKernelWeight0607summer_blup_(39.843, 58.907]'}",{'yield_label_Medium'),0.44,1,1.68
+"{'LeafWidth0607_blup_(69.993, 94.277]', 'Weight20Kernels0607summer_blup_(3.587, 4.993]'}",{'yield_label_Medium'),0.32,0.69,1.16
+"{'NodeNumberAboveEar0607summer_blup_(5.297, 6.973]', 'LeafWidth0607_blup_(69.993, 94.277]'}",{'yield_label_Medium'),0.31,0.65,1.09
+"{'TotalKernelWeight0607summer_blup_(39.843, 58.907]', 'TassLength0607_blup_(275.05, 355.59]'}",{'yield_label_Medium'),0.38,1,1.68
+"{'UpperLeafAngle0607_blup_(58.077, inf]', 'TotalKernelWeight0607summer_blup_(39.843, 58.907]'}",{'yield_label_Medium'),0.36,1,1.68
+"{'CobLength0607summer_blup_(114.927, 146.583]', 'CobDiam0607summer_blup_(22.78, 27.38]'}",{'yield_label_Medium'),0.32,0.65,1.1
+"{'TotalKernelWeight0607summer_blup_(39.843, 58.907]', 'CobDiam0607summer_blup_(22.78, 27.38]'}",{'yield_label_Medium'),0.42,1,1.68
+"{'CobDiam0607summer_blup_(22.78, 27.38]', 'Weight20Kernels0607summer_blup_(3.587, 4.993]'}",{'yield_label_Medium'),0.31,0.64,1.07
+"{'CobLength0607summer_blup_(114.927, 146.583]', 'KernelNoPerRow0607summer_blup_(20.447, 25.563]'}",{'yield_label_Medium'),0.32,0.66,1.11
+"{'CobLength0607summer_blup_(114.927, 146.583]', 'EarMass0607summer_blup_(60.353, 83.417]'}",{'yield_label_Medium'),0.33,0.76,1.28
+"{'CobLength0607summer_blup_(114.927, 146.583]', 'TotalKernelWeight0607summer_blup_(39.843, 58.907]'}",{'yield_label_Medium'),0.45,1,1.68
+"{'CobLength0607summer_blup_(114.927, 146.583]', 'Weight20Kernels0607summer_blup_(3.587, 4.993]'}",{'yield_label_Medium'),0.35,0.69,1.17
+"{'CobLength0607summer_blup_(114.927, 146.583]', 'NodeNumberBelowEar0607summer_blup_(6.957, 9.633]'}",{'yield_label_Medium'),0.3,0.68,1.14
+"{'NodeNumberAboveEar0607summer_blup_(5.297, 6.973]', 'CobLength0607summer_blup_(114.927, 146.583]'}",{'yield_label_Medium'),0.31,0.66,1.1
+"{'TotalKernelWeight0607summer_blup_(39.843, 58.907]', 'EarRowNo0607summer_blup_(13.163, 15.887]'}",{'yield_label_Medium'),0.32,1,1.68
+"{'EarMass0607summer_blup_(60.353, 83.417]', 'KernelNoPerRow0607summer_blup_(20.447, 25.563]'}",{'yield_label_Medium'),0.32,0.8,1.34
+"{'TotalKernelWeight0607summer_blup_(39.843, 58.907]', 'KernelNoPerRow0607summer_blup_(20.447, 25.563]'}",{'yield_label_Medium'),0.4,1,1.68
+"{'KernelNoPerRow0607summer_blup_(20.447, 25.563]', 'Weight20Kernels0607summer_blup_(3.587, 4.993]'}",{'yield_label_Medium'),0.31,0.75,1.26
+"{'KernelNoPerRow0607summer_blup_(20.447, 25.563]', 'TotalKernelNo0607summer_blup_(209.24, 271.98]'}",{'yield_label_Medium'),0.32,0.75,1.25
+"{'EarMass0607summer_blup_(60.353, 83.417]', 'TotalKernelWeight0607summer_blup_(39.843, 58.907]'}",{'yield_label_Medium'),0.42,1,1.68
+"{'EarMass0607summer_blup_(60.353, 83.417]', 'TotalKernelNo0607summer_blup_(209.24, 271.98]'}",{'yield_label_Medium'),0.34,0.84,1.41
+"{'TotalKernelWeight0607summer_blup_(39.843, 58.907]', 'Weight20Kernels0607summer_blup_(3.587, 4.993]'}",{'yield_label_Medium'),0.44,1,1.68
+"{'TotalKernelWeight0607summer_blup_(39.843, 58.907]', 'TotalKernelNo0607summer_blup_(209.24, 271.98]'}",{'yield_label_Medium'),0.4,1,1.68
+"{'NodeNumberBelowEar0607summer_blup_(6.957, 9.633]', 'TotalKernelWeight0607summer_blup_(39.843, 58.907]'}",{'yield_label_Medium'),0.37,1,1.68
+"{'NodeNumberAboveEar0607summer_blup_(5.297, 6.973]', 'TotalKernelWeight0607summer_blup_(39.843, 58.907]'}",{'yield_label_Medium'),0.4,1,1.68
+"{'TotalKernelNo0607summer_blup_(209.24, 271.98]', 'Weight20Kernels0607summer_blup_(3.587, 4.993]'}",{'yield_label_Medium'),0.31,0.86,1.44
+"{'DaysToAnthesis0607_summer_blup_(75.62, 92.83]', 'TotalKernelWeight0607summer_blup_(39.843, 58.907]', 'DaysToSilk0607_summer_blup_(77.417, 96.163]'}",{'yield_label_Medium'),0.34,1,1.68
+"{'LeafWidth0607_blup_(69.993, 94.277]', 'CobDiam0607summer_blup_(22.78, 27.38]', 'TotalKernelWeight0607summer_blup_(39.843, 58.907]'}",{'yield_label_Medium'),0.32,1,1.68
+"{'CobLength0607summer_blup_(114.927, 146.583]', 'LeafWidth0607_blup_(69.993, 94.277]', 'TotalKernelWeight0607summer_blup_(39.843, 58.907]'}",{'yield_label_Medium'),0.33,1,1.68
+"{'EarMass0607summer_blup_(60.353, 83.417]', 'LeafWidth0607_blup_(69.993, 94.277]', 'TotalKernelWeight0607summer_blup_(39.843, 58.907]'}",{'yield_label_Medium'),0.31,1,1.68
+"{'LeafWidth0607_blup_(69.993, 94.277]', 'TotalKernelWeight0607summer_blup_(39.843, 58.907]', 'Weight20Kernels0607summer_blup_(3.587, 4.993]'}",{'yield_label_Medium'),0.32,1,1.68
+"{'NodeNumberAboveEar0607summer_blup_(5.297, 6.973]', 'LeafWidth0607_blup_(69.993, 94.277]', 'TotalKernelWeight0607summer_blup_(39.843, 58.907]'}",{'yield_label_Medium'),0.31,1,1.68
+"{'CobLength0607summer_blup_(114.927, 146.583]', 'TotalKernelWeight0607summer_blup_(39.843, 58.907]', 'CobDiam0607summer_blup_(22.78, 27.38]'}",{'yield_label_Medium'),0.32,1,1.68
+"{'TotalKernelWeight0607summer_blup_(39.843, 58.907]', 'CobDiam0607summer_blup_(22.78, 27.38]', 'Weight20Kernels0607summer_blup_(3.587, 4.993]'}",{'yield_label_Medium'),0.31,1,1.68
+"{'CobLength0607summer_blup_(114.927, 146.583]', 'TotalKernelWeight0607summer_blup_(39.843, 58.907]', 'KernelNoPerRow0607summer_blup_(20.447, 25.563]'}",{'yield_label_Medium'),0.32,1,1.68
+"{'CobLength0607summer_blup_(114.927, 146.583]', 'EarMass0607summer_blup_(60.353, 83.417]', 'TotalKernelWeight0607summer_blup_(39.843, 58.907]'}",{'yield_label_Medium'),0.33,1,1.68
+"{'CobLength0607summer_blup_(114.927, 146.583]', 'TotalKernelWeight0607summer_blup_(39.843, 58.907]', 'Weight20Kernels0607summer_blup_(3.587, 4.993]'}",{'yield_label_Medium'),0.35,1,1.68
+"{'CobLength0607summer_blup_(114.927, 146.583]', 'NodeNumberBelowEar0607summer_blup_(6.957, 9.633]', 'TotalKernelWeight0607summer_blup_(39.843, 58.907]'}",{'yield_label_Medium'),0.3,1,1.68
+"{'NodeNumberAboveEar0607summer_blup_(5.297, 6.973]', 'CobLength0607summer_blup_(114.927, 146.583]', 'TotalKernelWeight0607summer_blup_(39.843, 58.907]'}",{'yield_label_Medium'),0.31,1,1.68
+"{'EarMass0607summer_blup_(60.353, 83.417]', 'TotalKernelWeight0607summer_blup_(39.843, 58.907]', 'KernelNoPerRow0607summer_blup_(20.447, 25.563]'}",{'yield_label_Medium'),0.32,1,1.68
+"{'TotalKernelWeight0607summer_blup_(39.843, 58.907]', 'KernelNoPerRow0607summer_blup_(20.447, 25.563]', 'Weight20Kernels0607summer_blup_(3.587, 4.993]'}",{'yield_label_Medium'),0.31,1,1.68
+"{'TotalKernelWeight0607summer_blup_(39.843, 58.907]', 'KernelNoPerRow0607summer_blup_(20.447, 25.563]', 'TotalKernelNo0607summer_blup_(209.24, 271.98]'}",{'yield_label_Medium'),0.32,1,1.68
+"{'EarMass0607summer_blup_(60.353, 83.417]', 'TotalKernelWeight0607summer_blup_(39.843, 58.907]', 'TotalKernelNo0607summer_blup_(209.24, 271.98]'}",{'yield_label_Medium'),0.34,1,1.68
+"{'TotalKernelWeight0607summer_blup_(39.843, 58.907]', 'TotalKernelNo0607summer_blup_(209.24, 271.98]', 'Weight20Kernels0607summer_blup_(3.587, 4.993]'}",{'yield_label_Medium'),0.31,1,1.68
